@@ -12,6 +12,16 @@ dist
 dist-ssr
 *.local
 
+# Environment variables — NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Backup folders — local only
+*_backup_*/
+src_backup_*/
+project_docs_backup_*/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

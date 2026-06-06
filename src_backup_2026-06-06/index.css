@@ -1,0 +1,88 @@
+/* caremeHUB — Global Reset & CSS Variables */
+/* Version: 4.0.0 — Full-width, no constraints, white theme */
+
+:root {
+  /* Brand colours */
+  --primary:       #7c3aed;
+  --primary-hover: #6d28d9;
+  --careme:        #d97706;
+  --hub:           #16a34a;
+  --alive:         #10b981;
+  --live-red:      #ef4444;
+
+  /* Surface & text */
+  --bg:            #ffffff;
+  --surface:       #fafafa;
+  --text:          #111111;
+  --muted:         #9ca3af;
+  --border:        #e5e7eb;
+
+  /* Typography */
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg:  0 8px 40px rgba(0,0,0,0.12);
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  color-scheme: light;   /* always light — no dark mode */
+}
+
+/* ── Hard reset ────────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  color: #111;
+  overflow: hidden;   /* app handles its own scroll */
+}
+
+/* ── Root: true full-screen, no max-width, no borders ─────── */
+#root {
+  width: 100%;         /* full viewport width */
+  height: 100%;
+  min-height: 100svh;
+  margin: 0;           /* no centering */
+  border: none;        /* no border-inline */
+  text-align: left;    /* reset center alignment */
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* ── Typography reset ──────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+p { margin: 0; }
+
+code, pre {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+}
+
+/* ── Scrollbar (webkit) ────────────────────────────────────── */
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
